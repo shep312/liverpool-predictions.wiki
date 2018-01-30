@@ -8,4 +8,4 @@ I have kept track of the model's performance in live to keep an eye on how well 
 | 2018-01-01: Burnley (A)| 78.69 | 12.81 | 8.49 | Win | 1 | 0.24 | 
 | 2018-01-14: Manchester City (H)| 55.91 | 28.96 | 15.14 | Win | 1 | 0.58 | 
 | 2018-01-22: Swansea City (A)| 32.00 | 25.51 | 42.49 | Loss | 1 | 0.85 | 
-| 2018-01-30: Huddersfield Town (A)| 52.49 | 15.70 | 31.81 |  |  |  | 
+| 2018-01-30: Huddersfield Town (A)| 44.91 | 17.72 | 37.37 |  |  |  | 
