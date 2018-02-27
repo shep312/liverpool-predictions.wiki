@@ -11,4 +11,4 @@ I have kept track of the model's performance in live to keep an eye on how well 
 | 2018-01-30: Huddersfield Town (A)| 44.91 | 17.72 | 37.37 | Win | 1 | 0.80 | 
 | 2018-02-02: Tottenham Hotspur (H)| 72.71 | 11.34 | 15.95 | Draw | 0 | 2.12 | 
 | 2018-02-11: Southampton (A)| 36.69 | 39.62 | 23.69 | Win | 0 | 1.00 | 
-| 2018-02-24: West Ham United (H)| 38.99 | 35.67 | 25.34 |  |  |  | 
+| 2018-02-24: West Ham United (H)| 38.99 | 35.67 | 25.34 | Win | 1 | 0.94 | 
