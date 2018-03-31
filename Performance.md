@@ -14,11 +14,11 @@ I have kept track of the model's performance in live to keep an eye on how well 
 | 2018-02-24: West Ham United (H)| 38.99 | 35.67 | 25.34 | Win | 1 | 0.94 | 
 | 0.9933: Newcastle United (H)| 43.47 | 32.41 | 24.13 | Win | 1 |  | 
 | 0.9940: Manchester United (A)| 24.70 | 40.64 | 34.67 | Loss | 0 |  | 
-| 0.9946: Watford FC (H)| 28.99 | 24.66 | 46.35 |  |  |  | 
-| 0.9959: Crystal Palace (A)| 29.20 | 34.91 | 35.89 |  |  |  | 
-| 0.9967: Everton FC (A)| 33.83 | 20.79 | 45.38 |  |  |  | 
-| 0.9972: AFC Bournemouth (H)| 39.25 | 30.31 | 30.43 |  |  |  | 
-| 0.9980: West Bromwich Albion (A)| 41.98 | 28.46 | 29.56 |  |  |  | 
-| 0.9986: Stoke City (H)| 32.77 | 41.50 | 25.73 |  |  |  | 
-| 0.9992: Chelsea FC (A)| 18.18 | 33.42 | 48.40 |  |  |  | 
-| 1.0000: Brighton & Hove Albion (H)| 49.24 | 27.19 | 23.57 |  |  |  | 
+| 0.9946: Watford FC (H)| 28.99 | 24.66 | 46.35 | Win | 0 |  | 
+| 0.9959: Crystal Palace (A)| 53.35 | 18.86 | 27.79 |  |  |  | 
+| 0.9966: Everton FC (A)| 38.77 | 20.12 | 41.11 |  |  |  | 
+| 0.9972: AFC Bournemouth (H)| 38.79 | 16.36 | 44.86 |  |  |  | 
+| 0.9980: West Bromwich Albion (A)| 45.84 | 24.19 | 29.97 |  |  |  | 
+| 0.9986: Stoke City (H)| 48.32 | 18.55 | 33.14 |  |  |  | 
+| 0.9992: Chelsea FC (A)| 21.09 | 32.76 | 46.15 |  |  |  | 
+| 1.0000: Brighton & Hove Albion (H)| 56.90 | 20.25 | 22.84 |  |  |  | 
