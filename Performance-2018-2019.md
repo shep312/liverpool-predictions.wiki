@@ -1,4 +1,8 @@
+Predictions for the 2018/2019 season
+
+
 | Date: Opposition | Win | Draw | Loss | | | |
+| --- | --- | --- | --- | --- | --- | --- |
 | 0.9761: Brighton & Hove Albion (H)| 54.25 | 31.70 | 14.05 |  |  |  | 
 | 0.9768: Leicester City (A)| 36.03 | 41.34 | 22.62 |  |  |  | 
 | 0.9781: Tottenham Hotspur (A)| 28.69 | 29.79 | 41.52 |  |  |  | 
